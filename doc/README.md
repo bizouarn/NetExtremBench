@@ -27,6 +27,7 @@ Un document par benchmark : objectif, code testé, résultats, conclusion.
 | `AppendBench` | [`StringBuilder.Append` : char vs string](AppendBench.md) | ✅ |
 | `Capitalize` | [Mettre en majuscule la première lettre (string vs span)](Capitalize.md) | ✅ |
 | `DateFormattingBenchmark` | [Formatage massif de dates (ToString vs TryFormat + StringPool)](DateFormattingBenchmark.md) | ✅ |
+| `FirstLineConverterBenchmark` | [Première ligne d'une string : `ReplaceLineEndings` vs `SearchValues` + `IndexOfAny`](FirstLineConverterBenchmark.md) | ✅ |
 | `GetTraduction` | [Découpage d'un identifiant `groupe|id` (span vs Split)](GetTraduction.md) | ✅ |
 | `IndexOf` | [IndexOf char vs string vs AggressiveInlining](IndexOf.md) | ✅ |
 | `NormalizationBenchmark` | [Échappement de caractères interdits](NormalizationBenchmark.md) | ✅ |
